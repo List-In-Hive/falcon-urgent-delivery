@@ -18,3 +18,4 @@ To have the next run write about something specific, add a line here. The run us
 | 2026-11-03 | how-to-pack-for-same-day-courier-las-vegas | Packing and labeling envelopes and boxes; "how to pack for a courier" |
 | 2026-11-10 | holiday-courier-delivery-las-vegas | Planning deliveries in the November and December holiday rush; "holiday courier delivery Las Vegas" |
 | 2026-11-20 | dental-lab-delivery-las-vegas | Dental offices and labs moving cases, impressions and supplies; "dental lab delivery Las Vegas" |
+| 2026-11-28 | medical-supply-delivery-las-vegas | Medical supplies and DME between suppliers, clinics and offices; "medical supply delivery Las Vegas" |
