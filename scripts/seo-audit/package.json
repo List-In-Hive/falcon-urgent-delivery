@@ -1,0 +1,9 @@
+{
+  "name": "seo-audit",
+  "private": true,
+  "type": "module",
+  "description": "Checks the built website for SEO problems. Run after npm run build.",
+  "dependencies": {
+    "node-html-parser": "7.0.1"
+  }
+}

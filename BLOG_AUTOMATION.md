@@ -17,6 +17,8 @@ Only these, and only new files except the topics log:
 
 Never change anything else: no code, no prices, no other articles, no existing images, no `package.json`, no settings. If the build only passes by changing something outside this list, stop and report it instead of publishing.
 
+These rules cover the blog steps. The SEO step in `SEO_AUTOMATION.md` runs before them with its own rules and its own commit, so its changes are already pushed when the blog steps start.
+
 ## Steps
 
 ### 1. Set up
